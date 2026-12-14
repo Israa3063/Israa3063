@@ -2,35 +2,43 @@
 
 ### Junior Java Backend Developer
 
-I'm a backend developer focused on building RESTful APIs and database-driven applications. I'm currently developing my skills in Java, Spring Boot, and backend development.
+I'm a backend developer interested in building RESTful APIs and database-driven applications. I'm currently focusing on Java and Spring Boot while building on my previous experience with backend development using ASP.NET Core.
 
 ###  Technical Skills
 
-- **Languages:** Java, C#, SQL
-- **Backend:** Spring Boot, Spring MVC, ASP.NET Core, REST APIs
+- **Programming Languages:** Java, C#, SQL
+- **Backend Development:** Spring Boot, Spring MVC, ASP.NET Core, RESTful APIs
 - **Databases:** MySQL, SQL Server
-- **ORM:** Spring Data JPA, Hibernate, Entity Framework Core
+- **ORM & Data Access:** Spring Data JPA, Hibernate, Entity Framework Core
 - **Tools:** Git, GitHub, IntelliJ IDEA, Postman
 
 ###  Featured Projects
 
-**TicketRush** – Java, Spring Boot, MySQL  
-A backend application for managing events and ticket bookings.  
-[View Repository](https://github.com/Israa3063/TicketRush)
+#### 1. BIBLIO — Smart Library Management System
+**ASP.NET Core | Web API | SQL Server**
 
-**DefendX – AI-Based Intrusion Prevention System**  
-ASP.NET Core MVC, Entity Framework Core, SQL Server  
-Contributed to database design, backend controllers and services, authentication, and AI service integration.  
-[View Repository](https://github.com/mohammedhamdy102003/IPS_Final_Project)
+A full-stack application for managing and organizing digital content and books. Contributed to database design and implementation and developed filtering functionality for retrieving content.
 
-**BIBLIO Platform, Smart Library Management System
-A full-stack application for managing and organizing digital content and books. Contributed to database design and implementation, as well as developing filtering functionality for content retrieval.
-[View Repository](https://github.com/Salah-A-hmed/MyLib)
+[🔗 View Repository](https://github.com/Salah-A-hmed/MyLib)
+
+#### 2. DefendX — AI-Based Intrusion Prevention System
+**ASP.NET Core MVC | Entity Framework Core | SQL Server**
+
+Contributed to database design and implementation, developed most backend controllers and services, implemented authentication and role-based authorization, and integrated backend components with the AI prediction service.
+
+[🔗 View Repository](https://github.com/mohammedhamdy102003/IPS_Final_Project)
+
+#### 3. TicketRush — Event & Ticket Booking System
+**Java | Spring Boot | MySQL**
+
+A backend application for managing events and ticket bookings.
+
+[🔗 View Repository](https://github.com/Israa3063/TicketRush)
 
 ###  Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/israa-khalaf-9683a1405
-- Email: israakhalaf33@gmail.com
+- **LinkedIn:** [Israa Khalaf](https://www.linkedin.com/in/israa-khalaf-9683a1405)
+- **Email:** [israakhalaf33@gmail.com](mailto:israakhalaf33@gmail.com)
   
 
 <!---
